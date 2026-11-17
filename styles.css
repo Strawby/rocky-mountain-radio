@@ -77,3 +77,16 @@
   width:2px;height:7px;background:var(--gold2);
   box-shadow:0 0 3px #e6ad6870;pointer-events:none;
 }
+
+/* FOUR STATION UPGRADE */
+.current-station-strip{display:flex;gap:13px;align-items:baseline;flex-wrap:wrap;margin-top:15px;padding:12px 17px;border:1px solid #77735c;background:#1c2a23;color:#e9c18c}
+.current-station-strip span:first-child{font:700 9px 'DM Sans',sans-serif;letter-spacing:1.5px;color:#bcb49a}
+.current-station-strip strong{font:600 22px 'Oswald',sans-serif;letter-spacing:1.5px}
+.current-station-strip span:last-child{font:500 16px 'Playfair Display',Georgia,serif}
+.station-pick{display:flex;flex-direction:column;gap:7px;margin:0 0 18px;padding:15px;border:1px solid #626c55;background:#25362b}
+.station-pick label{color:var(--gold2);font:700 10px 'DM Sans',sans-serif;letter-spacing:1.5px}
+.station-pick select{width:100%;min-width:0;padding:12px 10px;background:#13221a;color:var(--cream);border:1px solid #998363;border-radius:3px;font:600 14px 'DM Sans',sans-serif}
+.station-pick select:disabled{opacity:.55;cursor:not-allowed}
+.station-pick small{color:#aaa992;font-size:11px;line-height:1.4}
+.freq-number.freq-four-digits{font-size:clamp(44px,5vw,75px);letter-spacing:-2px}
+@media(max-width:600px){.current-station-strip{gap:8px}.current-station-strip strong{font-size:17px}.current-station-strip span:last-child{font-size:14px}.freq-number.freq-four-digits{font-size:44px}}

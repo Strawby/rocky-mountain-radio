@@ -12,6 +12,15 @@ const demoKey = `rmr-demo-${stationId}`;
 const hasFirebase = Boolean(CONFIG.gmUid && CONFIG.firebase &&
   ['apiKey', 'authDomain', 'databaseURL', 'projectId', 'appId'].every((k) => CONFIG.firebase[k]));
 
+/* FOUR RADIO STATIONS - 2026 */
+const STATIONS = [
+  { code: 'KGRG', name: 'High Country Radio', frequency: '680', needle: '25%' },
+  { code: 'KDEN', name: 'Denver Continental', frequency: '900', needle: '50%' },
+  { code: 'KATOM', name: 'Atomic Jukebox', frequency: '1200', needle: '75%' },
+  { code: 'KBLK', name: 'Blackout Radio', frequency: '1600', needle: 'calc(100% - 2px)' }
+];
+const DEFAULT_STATION = 'KGRG';
+const stationIsValid = (value) => STATIONS.some((s) => s.code === value);
 let library = { music: [], combat: [], announcements: [], ambience: [] };
 let state = null;
 let tuned = false;
@@ -31,7 +40,7 @@ let demoChannel = null;
 
 const defaultAmbience = () => ({ trackId: null, playing: false,
   positionMs: 0, startedAt: Date.now(), revision: 0 });
-const defaultState = () => ({ mode: 'off', trackId: null, playing: false,
+const defaultState = () => ({ mode: 'off', station: DEFAULT_STATION, trackId: null, playing: false,
   positionMs: 0, startedAt: Date.now(), revision: 0, resume: null,
   combatActive: false, combatReturn: null, ambience: defaultAmbience() });
 // Existing Firebase stations without an ambience field remain compatible.
@@ -39,6 +48,7 @@ const normalizeState = (value) => {
   const fallback = defaultState();
   if (!value || typeof value !== 'object') return fallback;
   return { ...fallback, ...value,
+    station: stationIsValid(value.station) ? value.station : DEFAULT_STATION,
     // Older deployments have no combat flag or stored pre-combat radio snapshot.
     combatActive: value.combatActive === true || (value.combatActive == null && value.mode === 'combat'),
     combatReturn: value.combatReturn && typeof value.combatReturn === 'object' ? value.combatReturn : null,
@@ -50,7 +60,8 @@ const currentPosition = (s = state) => {
   return Math.max(0, Number(s.positionMs || 0) + Math.max(0, now() - Number(s.startedAt || now())));
 };
 const list = (kind) => kind === 'announcement' ? library.announcements
-  : kind === 'ambience' ? library.ambience : kind === 'combat' ? library.combat : library.music;
+  : kind === 'ambience' ? library.ambience : kind === 'combat' ? library.combat
+  : library.music.filter((track) => track.station === (state?.station || DEFAULT_STATION));
 const activeRotation = (s = state) => s?.combatActive ? 'combat' : 'music';
 const trackFor = (s = state) => s ? list(s.mode).find((t) => t.id === s.trackId) : undefined;
 const ambientTrackFor = (s = state?.ambience) => s ? library.ambience.find((t) => t.id === s.trackId) : undefined;
@@ -142,6 +153,7 @@ function updatePanel() {
   $('combatToggle').classList.toggle('active', Boolean(state?.combatActive));
   $('combatToggle').disabled = busyWriting || (!state?.combatActive && !library.combat.length);
   $('normalMusicSection').hidden = Boolean(state?.combatActive);
+  $('stationSelect').disabled = busyWriting || !isGM || Boolean(state?.combatActive);
   $('combatMusicSection').hidden = !state?.combatActive;
   $('pauseButton').querySelector('span').textContent = state?.playing ? 'PAUSE RADIO' : 'RESUME RADIO';
   $('ambientPauseButton').querySelector('span').textContent = state?.ambience?.playing ? 'PAUSE AMBIENCE' : 'RESUME AMBIENCE';
@@ -158,6 +170,14 @@ function updatePanel() {
 }
 
 function updateDisplay() {
+  const station = STATIONS.find((entry) => entry.code === state?.station) || STATIONS[0];
+  $('currentStationCode').textContent = station.code === 'KATOM' ? 'K-ATOM' : station.code;
+  $('currentStationName').textContent = station.name;
+  $('stationSelect').value = station.code;
+  const frequency = document.querySelector('.freq-number');
+  frequency.textContent = station.frequency;
+  frequency.classList.toggle('freq-four-digits', station.frequency.length > 3);
+  document.querySelector('.freq-scale .needle').style.left = station.needle;
   document.body.classList.toggle('combat-active', Boolean(state?.combatActive));
   $('combatStatus').hidden = !state?.combatActive;
   const track = trackFor();
@@ -296,6 +316,7 @@ function onState(next) {
   if (advancingRevision !== null && state.revision !== advancingRevision) advancingRevision = null;
   if (!previous || previous.revision !== state.revision || previous.trackId !== state.trackId || previous.playing !== state.playing) syncAudio();
   if (!previous || previous.ambience.revision !== state.ambience.revision || previous.ambience.trackId !== state.ambience.trackId || previous.ambience.playing !== state.ambience.playing) syncAmbience();
+  if (!previous || previous.station !== state.station) renderLibrary();
   updateDisplay();
 }
 function setTuned(value) {
@@ -324,6 +345,7 @@ async function send(next, layer = 'radio') {
         startedAt: timestamp
       } }
     : { ...base,
+        station: stationIsValid(next.station) ? next.station : base.station,
         mode: next.mode, trackId: next.trackId ?? null, playing: Boolean(next.playing),
         positionMs: Math.max(0, Number(next.positionMs) || 0),
         resume: next.resume ?? null,
@@ -472,6 +494,23 @@ function hookButtons() {
     if (controlsOpen) $('gmPanel').scrollIntoView({ block: 'start', behavior: 'smooth' });
   });
   $('combatToggle').addEventListener('click', toggleCombat);
+  $('stationSelect').addEventListener('change', async (event) => {
+    const selected = event.target.value;
+    if (!isGM || busyWriting || state?.combatActive || !stationIsValid(selected)) {
+      event.target.value = state?.station || DEFAULT_STATION;
+      return;
+    }
+    if (selected === state?.station) return;
+    const tracks = library.music.filter((track) => track.station === selected);
+    if (!tracks.length) {
+      notify('No songs are assigned to that station.');
+      event.target.value = state?.station || DEFAULT_STATION;
+      return;
+    }
+    // Change both station and selected song in one synchronized Firebase write.
+    await send({ station: selected, mode: 'music', trackId: tracks[0].id,
+      playing: true, positionMs: 0, resume: null });
+  });
   $('pauseButton').addEventListener('click', pauseResume);
   $('backButton').addEventListener('click', () => adjacentMusic(-1));
   $('nextButton').addEventListener('click', () => adjacentMusic(1));

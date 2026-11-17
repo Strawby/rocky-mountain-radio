@@ -55,6 +55,11 @@
       </aside>
     </section>
 
+    <div class="current-station-strip" aria-label="Current synchronized radio station">
+      <span>NOW TUNED TO</span><strong id="currentStationCode">KGRG</strong>
+      <span id="currentStationName">High Country Radio</span>
+    </div>
+
     <section class="ambient-strip" aria-label="Ambient soundscape status">
       <div class="ambient-mark" aria-hidden="true">≈</div>
       <div class="ambient-text"><span class="subheading">INDEPENDENT AMBIENCE LAYER</span><strong id="ambientTitle">No ambient soundscape selected</strong><small id="ambientArtist">Start an ambient track from the GM console.</small></div>
@@ -92,7 +97,16 @@
         </div>
         <div class="library-grid">
           <div class="library-column">
-            <section id="normalMusicSection"><div class="library-title"><h3>Music rotation</h3><span>PLAY A TRACK</span></div><div id="musicList" class="track-list"></div></section>
+            <section id="normalMusicSection">
+              <div class="station-pick"><label for="stationSelect">SELECT STATION</label>
+                <select id="stationSelect" aria-label="Choose the station for all listeners">
+                  <option value="KGRG">KGRG · High Country Radio</option>
+                  <option value="KDEN">KDEN · Denver Continental</option>
+                  <option value="KATOM">K-ATOM · Atomic Jukebox</option>
+                  <option value="KBLK">KBLK · Blackout Radio</option>
+                </select><small>Changing the station starts its first track for all listeners.</small>
+              </div>
+              <div class="library-title"><h3>Music rotation</h3><span>PLAY A TRACK</span></div><div id="musicList" class="track-list"></div></section>
             <section id="combatMusicSection" hidden><div class="library-title"><h3>Combat rotation</h3><span>COMBAT TRACKS</span></div><p class="combat-list-note">The combat playlist replaces regular music until you end combat.</p><div id="combatList" class="track-list"></div></section>
           </div>
           <div class="library-column"><div class="library-title"><h3>Announcements and cues</h3><span>PLAY AUDIO CUE</span></div><div id="announcementList" class="track-list"></div></div>
