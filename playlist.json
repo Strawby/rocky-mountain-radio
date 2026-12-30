@@ -1528,6 +1528,62 @@
       "artist": "Demo station ID — replace with any recorded announcement or audio cue",
       "src": "media/station-ident.mp3",
       "duration": 6
+    },
+    {
+      "id": "honey-oct-18-pm-lights-in-georgetown",
+      "title": "Oct 18 PM - Lights in Georgetown",
+      "artist": "Honey · Denver Radio",
+      "src": "media/announcements/honey/01-Honey-Oct-18-PM-Lights-in-Georgetown.mp3",
+      "duration": 24
+    },
+    {
+      "id": "honey-oct-20-pm-vale-files-from-dumont",
+      "title": "Oct 20 PM - Vale Files from Dumont",
+      "artist": "Honey · Denver Radio",
+      "src": "media/announcements/honey/02-Honey-Oct-20-PM-Vale-Files-from-Dumont.mp3",
+      "duration": 45
+    },
+    {
+      "id": "honey-oct-21-am-the-ghost-at-red-rocket",
+      "title": "Oct 21 AM - The Ghost at Red Rocket",
+      "artist": "Honey · Denver Radio",
+      "src": "media/announcements/honey/03-Honey-Oct-21-AM-The-Ghost-at-Red-Rocket.mp3",
+      "duration": 27
+    },
+    {
+      "id": "honey-oct-24-pm-whos-buying",
+      "title": "Oct 24 PM - Who's Buying",
+      "artist": "Honey · Denver Radio",
+      "src": "media/announcements/honey/04-Honey-Oct-24-PM-Whos-Buying.mp3",
+      "duration": 23
+    },
+    {
+      "id": "honey-oct-27-pm-a-table-at-patricks",
+      "title": "Oct 27 PM - A Table at Patrick's",
+      "artist": "Honey · Denver Radio",
+      "src": "media/announcements/honey/05-Honey-Oct-27-PM-A-Table-at-Patricks.mp3",
+      "duration": 26
+    },
+    {
+      "id": "honey-council-ncr-priority",
+      "title": "Council - NCR Priority",
+      "artist": "Honey · Denver Radio",
+      "src": "media/announcements/honey/06-Honey-Council-NCR-Priority.mp3",
+      "duration": 13
+    },
+    {
+      "id": "honey-council-clinic-retained",
+      "title": "Council - Clinic Retained",
+      "artist": "Honey · Denver Radio",
+      "src": "media/announcements/honey/07-Honey-Council-Clinic-Retained.mp3",
+      "duration": 14
+    },
+    {
+      "id": "honey-council-shared-schedule",
+      "title": "Council - Shared Schedule",
+      "artist": "Honey · Denver Radio",
+      "src": "media/announcements/honey/08-Honey-Council-Shared-Schedule.mp3",
+      "duration": 15
     }
   ],
   "ambience": [
