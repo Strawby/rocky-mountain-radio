@@ -50,13 +50,20 @@ try {
   // The listener's ambience must not stop or start again while the page looks for a new broadcast.
   await listener.evaluate(() => { globalThis.stops = 0; for (const name of ['pause', 'emptied', 'loadstart']) document.getElementById('ambientAudio').addEventListener(name, () => { stops++; }); });
 
-  playlist.announcements.push(track('news'));
+  playlist.announcements.push(track('news', { gain: -6 }));
   await gm.close(); gm = await open();
   requests = 0;
   await play(gm, 'news');
   await until(listener, 'stationAudio', 'news');
   assert.equal(requests, 1, 'the listener asked once');
   assert.equal(await listener.textContent('#trackTitle'), 'Track news');
+  const volume = async (expected) => { const { stationAudio } = await sounds(listener); assert.ok(Math.abs(stationAudio.volume - expected) < 1e-3, `${stationAudio.volume} is not ${expected}`); };
+  await volume(0.1 * 10 ** (-6 / 20));
+  await listener.focus('#volumeSlider'); await listener.keyboard.press('End');
+  await volume(10 ** (-6 / 20));
+  await listener.keyboard.press('Home');
+  await volume(0);
+  await listener.locator('#volumeSlider').fill('100');
   assert.deepEqual([(await sounds(listener)).ambientAudio.playing, await listener.evaluate(() => stops)], [true, 0], 'the ambience was never interrupted');
 
   // One that only the GM's page knows.
@@ -73,6 +80,7 @@ try {
   await play(gm, 'song');
   await until(listener, 'stationAudio', 'song');
   assert.match(await listener.textContent('#audioHint'), /You are tuned in/);
+  await volume(0.1);
 
   assert.deepEqual(errors, []);
   console.log('browser check passed');

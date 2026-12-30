@@ -280,6 +280,15 @@ function updateWave(active) {
   $('wavePath').setAttribute('d', d);
 }
 
+// What a listener hears: their own slider, times the track's gain from playlist.json (tools/measure-loudness.mjs).
+// A track without a gain plays exactly at the slider's volume.
+const volumes = new Map([[audio, { level: 1, gain: 0 }], [ambientAudio, { level: 1, gain: 0 }]]);
+function setVolume(player, change) {
+  const volume = Object.assign(volumes.get(player), change);
+  player.volume = Math.max(0, Math.min(1, volume.level * 10 ** (volume.gain / 20)));
+}
+const gainOf = (track) => (Number.isFinite(track.gain) ? track.gain : 0);
+
 function syncAudio() {
   lookForTrack(layers.radio);
   const track = trackFor();
@@ -290,6 +299,7 @@ function syncAudio() {
   const changed = audio.dataset.trackId !== track.id || audio.dataset.audioSrc !== src;
   if (changed) {
     audio.pause(); audio.dataset.trackId = track.id; audio.dataset.audioSrc = src;
+    setVolume(audio, { gain: gainOf(track) });
     audio.src = src; audio.load();
   }
   const expected = currentPosition() / 1000;
@@ -328,6 +338,7 @@ function syncAmbience() {
   if (changed) {
     ambientAudio.pause();
     ambientAudio.dataset.trackId = track.id; ambientAudio.dataset.audioSrc = src;
+    setVolume(ambientAudio, { gain: gainOf(track) });
     ambientAudio.src = src; ambientAudio.load();
   }
   const expected = ambientPosition() / 1000;
@@ -506,7 +517,7 @@ function hookButtons() {
       : 100;
     const slider = $(sliderId);
     slider.value = String(initial);
-    player.volume = volumeGain(initial);
+    setVolume(player, { level: volumeGain(initial) });
     $(labelId).textContent = `${initial}%`;
     localStorage.setItem(savedKey, String(initial));
     // Gentle pointer-only detent around normal volume (100%).
@@ -520,7 +531,7 @@ function hookButtons() {
       const raw = safeVolume(event.target.value);
       const selected = pointerDragging && Math.abs(raw - 100) <= 4 ? 100 : raw;
       slider.value = String(selected);
-      player.volume = volumeGain(selected);
+      setVolume(player, { level: volumeGain(selected) });
       $(labelId).textContent = `${selected}%`;
       localStorage.setItem(savedKey, String(selected));
     });

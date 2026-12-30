@@ -110,7 +110,7 @@ Commit/upload your edited `config.js` to GitHub, then refresh the deployed page.
    ```
 
 4. Set `duration` to the **audio's length in seconds** (it is used for progress/automatic next-track). Browser metadata takes priority after the audio loads. Use unique IDs. Commit and push the media file **and** `playlist.json`.
-5. Pages that are already open load `playlist.json` again by themselves the first time you broadcast a track they don't know. Reload the GM's page once, so the new track is in your own list. A listener whose page still can't find it is told to reload.
+5. Run `node tools/measure-loudness.mjs` so the new track is as loud as the others ([Even loudness](#even-loudness)). Pages that are already open load `playlist.json` again by themselves the first time you broadcast a track they don't know. Reload the GM's page once, so the new track is in your own list. A listener whose page still can't find it is told to reload.
 
 You can also use absolute HTTPS URLs to directly hosted MP3/OGG files, but they should be playable in browsers and support seeking. A YouTube page URL will **not** work as an HTML audio source. Avoid including material you don't have rights to redistribute—GitHub Pages is publicly accessible.
 
@@ -199,3 +199,28 @@ The sample `playlist.json` includes two original synthesized 30-second ambient l
 Both Radio and Ambience have independent, per-listener volume controls. The scale is intentionally quiet for tabletop voice-chat use: **new 100% equals the old 10% audio level**, and **new 200% equals the old 100% audio level**. From 0–100, the slider increases gain smoothly from silence to 10% of the original maximum; from 100–200, it increases from 10% to the original maximum. No amplification above the original maximum occurs.
 
 A listener's previous settings are migrated once: old values at or below 10% keep the same actual volume, while louder saved values are limited to the new 100% for a quieter first visit. Each listener can adjust their own level afterward. Neither slider changes any other listener's volume, and neither affects Firebase synchronization or combat mode.
+
+## Even loudness
+
+Recordings differ a lot in loudness, so `playlist.json` stores a `gain` in dB for each track. The page multiplies it with the listener's own volume, and the result never goes above the browser's maximum. A track without `gain` plays as before. The audio files are never changed.
+
+```
+node tools/measure-loudness.mjs            measure every local track and save the gains
+node tools/measure-loudness.mjs --dry-run  only show the result
+```
+
+It needs [ffmpeg](https://ffmpeg.org) (Windows: `winget install Gyan.FFmpeg`) and takes about half a minute. Run it after adding or replacing tracks, and commit `playlist.json`.
+
+- Music and combat aim for −18 LUFS, announcements for −16. Ambience is left as it is.
+- A boost stops where the loudest peak would reach −1 dB. Tracks that stay below the target for that reason are listed.
+- At the top of the volume slider a boosted track can't get louder than the browser's maximum, so the evenness is best at normal volume.
+- iPhones and iPads ignore volume set by a web page. The sliders and the gain do nothing there.
+
+## Tests
+
+With Node 22.15 or later. The second needs Playwright and its Chromium, and plays generated sounds in the real page:
+
+```
+node --test tests/*.test.mjs
+PLAYWRIGHT_CORE=<path to playwright-core> CHROME_PATH=<Chromium> node tests/browser/check.mjs
+```

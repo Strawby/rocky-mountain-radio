@@ -6,7 +6,8 @@
       "artist": "Allan Gray",
       "src": "media/stations/KDEN/Allan%20Gray/Allan%20Gray%20-%20Swing%20Doors%20%5B035A1427%5D.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -5.7
     },
     {
       "id": "music-454472241b5f",
@@ -14,7 +15,8 @@
       "artist": "Ben Selvin",
       "src": "media/stations/KDEN/Ben%20Selvin/Ben%20Selvin%20-%20Happy%20Days%20Are%20Here%20Again.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 6.2
     },
     {
       "id": "music-60117539ca14",
@@ -22,7 +24,8 @@
       "artist": "Bert Weedon",
       "src": "media/stations/KDEN/Bert%20Weedon/Bert%20Weedon%20-%20Happy%20Times.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -3.7
     },
     {
       "id": "music-7ce3e8bfb0bb",
@@ -30,7 +33,8 @@
       "artist": "Bert Weedon",
       "src": "media/stations/KBLK/Bert%20Weedon/Bert%20Weedon%20-%20Lazy%20Day%20Blues.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -5
     },
     {
       "id": "music-2f773f2c32c8",
@@ -38,7 +42,8 @@
       "artist": "Bert Weedon",
       "src": "media/stations/KATOM/Bert%20Weedon/Bert%20Weedon%20-%20Roundhouse%20Rock.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -4.9
     },
     {
       "id": "music-e3bc1c9decd0",
@@ -46,7 +51,8 @@
       "artist": "Betty Hutton",
       "src": "media/stations/KATOM/Betty%20Hutton/Betty%20Hutton%20-%20He%27s%20a%20Demon%2C%20He%27s%20a%20Devil%2C%20He%27s%20a%20Doll.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -3
     },
     {
       "id": "music-e0cd81e2dcfc",
@@ -54,7 +60,8 @@
       "artist": "Betty Hutton",
       "src": "media/stations/KATOM/Betty%20Hutton/Betty%20Hutton%20-%20It%27s%20a%20Man.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -4.4
     },
     {
       "id": "music-9d52acbc6a27",
@@ -62,7 +69,8 @@
       "artist": "Big Maybelle",
       "src": "media/stations/KATOM/Big%20Maybelle/Big%20Maybelle%20-%20Whole%20Lotta%20Shakin%27%20Goin%27%20On.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": 0.7
     },
     {
       "id": "music-7b7f27995bf2",
@@ -70,7 +78,8 @@
       "artist": "Bill Haley & His Comets",
       "src": "media/stations/KATOM/Bill%20Haley%20%26%20His%20Comets/Bill%20Haley%20%26%20His%20Comets%20-%20%5BWe%27re%20Gonna%5D%20Rock%20Around%20The%20Clock.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -5.9
     },
     {
       "id": "music-52e02e494fef",
@@ -78,7 +87,8 @@
       "artist": "Billie Holiday",
       "src": "media/stations/KBLK/Billie%20Holiday/Billie%20Holiday%20-%20Crazy%20He%20Calls%20Me.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -0.1
     },
     {
       "id": "music-960a450f5a5a",
@@ -86,7 +96,8 @@
       "artist": "Billie Holiday",
       "src": "media/stations/KBLK/Billie%20Holiday/Billie%20Holiday%20-%20Easy%20Living.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -4.4
     },
     {
       "id": "music-a006c2071377",
@@ -94,7 +105,8 @@
       "artist": "Billy Munn",
       "src": "media/stations/KDEN/Billy%20Munn/Billy%20Munn%20-%20Jazzy%20Interlude.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -5.9
     },
     {
       "id": "music-44c1a4434660",
@@ -102,7 +114,8 @@
       "artist": "Billy Ward & His Dominoes",
       "src": "media/stations/KATOM/Billy%20Ward%20%26%20His%20Dominoes/Billy%20Ward%20%26%20His%20Dominoes%20-%20Sixty%20Minute%20Man.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -1.3
     },
     {
       "id": "music-ee2df08aef4e",
@@ -110,7 +123,8 @@
       "artist": "Bing Crosby",
       "src": "media/stations/KGRG/Bing%20Crosby/Bing%20Crosby%20-%20Empty%20Saddles.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -3.5
     },
     {
       "id": "music-2b7c6d0843df",
@@ -118,7 +132,8 @@
       "artist": "Bing Crosby",
       "src": "media/stations/KDEN/Bing%20Crosby/Bing%20Crosby%20-%20Something%27s%20Gotta%20Give.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -1.2
     },
     {
       "id": "music-39819176783b",
@@ -126,7 +141,8 @@
       "artist": "Bing Crosby",
       "src": "media/stations/KGRG/Bing%20Crosby/Bing%20Crosby%20-%20The%20Singing%20Sands%20of%20Alamosa.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 5.6
     },
     {
       "id": "music-89e1a7bf572e",
@@ -134,7 +150,8 @@
       "artist": "Bing Crosby & The Andrews Sisters",
       "src": "media/stations/KDEN/Bing%20Crosby%20%26%20The%20Andrews%20Sisters/Bing%20Crosby%20%26%20The%20Andrews%20Sisters%20-%20Accentuate%20the%20Positive.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 0
     },
     {
       "id": "music-0ecb5233af5e",
@@ -142,7 +159,8 @@
       "artist": "Bing Crosby & The Andrews Sisters",
       "src": "media/stations/KGRG/Bing%20Crosby%20%26%20The%20Andrews%20Sisters/Bing%20Crosby%20%26%20The%20Andrews%20Sisters%20-%20Don%27t%20Fence%20Me%20In.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 4.9
     },
     {
       "id": "music-e17118ee1bb6",
@@ -150,7 +168,8 @@
       "artist": "Bing Crosby & The Andrews Sisters",
       "src": "media/stations/KGRG/Bing%20Crosby%20%26%20The%20Andrews%20Sisters/Bing%20Crosby%20%26%20The%20Andrews%20Sisters%20-%20Pistol%20Packin%27%20Mama.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 1.6
     },
     {
       "id": "music-bcd1fd53d40b",
@@ -158,7 +177,8 @@
       "artist": "Blind Willie Johnson",
       "src": "media/stations/KBLK/Blind%20Willie%20Johnson/Blind%20Willie%20Johnson%20-%20Nobody%27s%20Fault%20But%20Mine.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 5.3
     },
     {
       "id": "music-01f5e54fc403",
@@ -166,7 +186,8 @@
       "artist": "Bob Crosby and the Bobcats",
       "src": "media/stations/KDEN/Bob%20Crosby%20and%20the%20Bobcats/Bob%20Crosby%20and%20the%20Bobcats%20-%20Dear%20Hearts%20and%20Gentle%20People.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 3.1
     },
     {
       "id": "music-34478e17c205",
@@ -174,7 +195,8 @@
       "artist": "Bob Crosby and the Bobcats",
       "src": "media/stations/KDEN/Bob%20Crosby%20and%20the%20Bobcats/Bob%20Crosby%20and%20the%20Bobcats%20-%20Happy%20Times%20%5B3D637EAD%5D.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -1.7
     },
     {
       "id": "music-d8436c7da585",
@@ -182,7 +204,8 @@
       "artist": "Bob Crosby and the Bobcats",
       "src": "media/stations/KDEN/Bob%20Crosby%20and%20the%20Bobcats/Bob%20Crosby%20and%20the%20Bobcats%20-%20Way%20Back%20Home.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -3.1
     },
     {
       "id": "music-ceafbcf246f4",
@@ -190,7 +213,8 @@
       "artist": "Bob Wills",
       "src": "media/stations/KGRG/Bob%20Wills/Bob%20Wills%20-%20Bubbles%20In%20My%20Beer.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 4.4
     },
     {
       "id": "music-605c0b4ba9bb",
@@ -198,7 +222,8 @@
       "artist": "Bob Wills",
       "src": "media/stations/KGRG/Bob%20Wills/Bob%20Wills%20-%20Steel%20Rag%20Guitar.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 3.9
     },
     {
       "id": "music-352a5edeb44a",
@@ -206,7 +231,8 @@
       "artist": "Bobby Darin",
       "src": "media/stations/KDEN/Bobby%20Darin/Bobby%20Darin%20-%20Mack%20the%20Knife.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -3.9
     },
     {
       "id": "music-876230ab829d",
@@ -214,7 +240,8 @@
       "artist": "Buddy Holly & the Crickets",
       "src": "media/stations/KATOM/Buddy%20Holly%20%26%20the%20Crickets/Buddy%20Holly%20%26%20the%20Crickets%20-%20That%E2%80%99ll%20Be%20the%20Day.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -6.5
     },
     {
       "id": "music-cdf6694731fb",
@@ -222,7 +249,8 @@
       "artist": "Carl Perkins",
       "src": "media/stations/KATOM/Carl%20Perkins/Carl%20Perkins%20-%20Blue%20Suede%20Shoes.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -1.1
     },
     {
       "id": "music-f33c620291aa",
@@ -230,7 +258,8 @@
       "artist": "Cass Daley",
       "src": "media/stations/KDEN/Cass%20Daley/Cass%20Daley%20-%20A%20Good%20Man%20Is%20Hard%20To%20Find.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 5.1
     },
     {
       "id": "music-9dcd831696db",
@@ -238,7 +267,8 @@
       "artist": "Chick Webb",
       "src": "media/stations/KDEN/Chick%20Webb/Chick%20Webb%20-%20I%20Can%27t%20Dance%20I%20Got%20Ants%20In%20My%20Pants.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 3.2
     },
     {
       "id": "music-6d31187e4724",
@@ -246,7 +276,8 @@
       "artist": "Chick Webb",
       "src": "media/stations/KBLK/Chick%20Webb/Chick%20Webb%20-%20Midnight%20In%20A%20Madhouse.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 2.5
     },
     {
       "id": "music-a8eccf344e01",
@@ -254,7 +285,8 @@
       "artist": "Chick Webb feat. Ella Fitzgerald",
       "src": "media/stations/KDEN/Chick%20Webb%20feat.%20Ella%20Fitzgerald/Chick%20Webb%20feat.%20Ella%20Fitzgerald%20-%20Undecided.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 0.9
     },
     {
       "id": "music-c7495e623648",
@@ -262,7 +294,8 @@
       "artist": "Chuck Berry",
       "src": "media/stations/KATOM/Chuck%20Berry/Chuck%20Berry%20-%20Johnny%20B.%20Goode.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -7.6
     },
     {
       "id": "music-eccdc829ecc6",
@@ -270,7 +303,8 @@
       "artist": "Chuck Berry",
       "src": "media/stations/KATOM/Chuck%20Berry/Chuck%20Berry%20-%20Maybelline.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -4.7
     },
     {
       "id": "music-62c7284cd85b",
@@ -278,7 +312,8 @@
       "artist": "Chuck Berry",
       "src": "media/stations/KATOM/Chuck%20Berry/Chuck%20Berry%20-%20Rock%20and%20Roll%20Music.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -8.7
     },
     {
       "id": "music-e654281e30a2",
@@ -286,7 +321,8 @@
       "artist": "Chuck Berry",
       "src": "media/stations/KATOM/Chuck%20Berry/Chuck%20Berry%20-%20Roll%20Over%20Beethoven.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -8.8
     },
     {
       "id": "music-c918ada3e6ab",
@@ -294,7 +330,8 @@
       "artist": "Chuck Berry",
       "src": "media/stations/KATOM/Chuck%20Berry/Chuck%20Berry%20-%20Sweet%20Little%20Sixteen.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -4.4
     },
     {
       "id": "music-6494411d7fa6",
@@ -302,7 +339,8 @@
       "artist": "Cole Porter",
       "src": "media/stations/KDEN/Cole%20Porter/Cole%20Porter%20-%20Anything%20Goes.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 4.8
     },
     {
       "id": "music-3911a53144be",
@@ -310,7 +348,8 @@
       "artist": "Commodores",
       "src": "media/stations/KATOM/Commodores/Commodores%20-%20Uranium.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -0.6
     },
     {
       "id": "music-a88bfa04c990",
@@ -318,7 +357,8 @@
       "artist": "Count Basie",
       "src": "media/stations/KDEN/Count%20Basie/Count%20Basie%20-%20Jumpin%27%20at%20the%20Woodside.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -1.3
     },
     {
       "id": "music-5cf6c058f477",
@@ -326,7 +366,8 @@
       "artist": "Danny Kaye & The Andrews Sisters",
       "src": "media/stations/KATOM/Danny%20Kaye%20%26%20The%20Andrews%20Sisters/Danny%20Kaye%20%26%20The%20Andrews%20Sisters%20-%20Civilization%20%28Bongo%2C%20Bongo%2C%20Bongo%29.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -4.4
     },
     {
       "id": "music-470d7baf82e1",
@@ -334,7 +375,8 @@
       "artist": "Darrell Wayne Perry & Tommy Smith",
       "src": "media/stations/KBLK/Darrell%20Wayne%20Perry%20%26%20Tommy%20Smith/Darrell%20Wayne%20Perry%20%26%20Tommy%20Smith%20-%20Goin%27%20Under.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -2.5
     },
     {
       "id": "music-82db4389cc9d",
@@ -342,7 +384,8 @@
       "artist": "Dean Martin",
       "src": "media/stations/KDEN/Dean%20Martin/Dean%20Martin%20-%20Ain%27t%20That%20A%20Kick%20In%20The%20Head.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -6.4
     },
     {
       "id": "music-b6a1aeb6cdfa",
@@ -350,7 +393,8 @@
       "artist": "Dion",
       "src": "media/stations/KATOM/Dion/Dion%20-%20The%20Wanderer.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -6.9
     },
     {
       "id": "music-05cd15c98e1e",
@@ -358,7 +402,8 @@
       "artist": "Eartha Kitt",
       "src": "media/stations/KBLK/Eartha%20Kitt/Eartha%20Kitt%20-%20I%20Want%20to%20Be%20Evil.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -7
     },
     {
       "id": "music-3d4ee847efef",
@@ -366,7 +411,8 @@
       "artist": "Eddie Duchin & Patricia Norman",
       "src": "media/stations/KDEN/Eddie%20Duchin%20%26%20Patricia%20Norman/Eddie%20Duchin%20%26%20Patricia%20Norman%20-%20Ol%27%20Man%20Mose.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 1.1
     },
     {
       "id": "music-bab181d8cbbb",
@@ -374,7 +420,8 @@
       "artist": "Eddy Arnold",
       "src": "media/stations/KGRG/Eddy%20Arnold/Eddy%20Arnold%20-%20Cattle%20Call.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 4.9
     },
     {
       "id": "music-da116fded35d",
@@ -382,7 +429,8 @@
       "artist": "Eddy Arnold",
       "src": "media/stations/KBLK/Eddy%20Arnold/Eddy%20Arnold%20-%20It%27s%20a%20Sin.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -3.7
     },
     {
       "id": "music-0db3c6a67097",
@@ -390,7 +438,8 @@
       "artist": "Eddy Christiani & Frans Poptie",
       "src": "media/stations/KDEN/Eddy%20Christiani%20%26%20Frans%20Poptie/Eddy%20Christiani%20%26%20Frans%20Poptie%20-%20Rhythm%20for%20You.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -4.7
     },
     {
       "id": "music-cce4e8d8d8a6",
@@ -398,7 +447,8 @@
       "artist": "Ella Fitzgerald",
       "src": "media/stations/KDEN/Ella%20Fitzgerald/Ella%20Fitzgerald%20-%20Blue%20Skies.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -3.6
     },
     {
       "id": "music-09e403b59a51",
@@ -406,7 +456,8 @@
       "artist": "Ella Fitzgerald",
       "src": "media/stations/KBLK/Ella%20Fitzgerald/Ella%20Fitzgerald%20-%20When%20I%20Get%20Low%20I%20Get%20High.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 6.2
     },
     {
       "id": "music-3dc6943bb081",
@@ -414,7 +465,8 @@
       "artist": "Ella Fitzgerald & The Ink Spots",
       "src": "media/stations/KBLK/Ella%20Fitzgerald%20%26%20The%20Ink%20Spots/Ella%20Fitzgerald%20%26%20The%20Ink%20Spots%20-%20Into%20Each%20Life%20Some%20Rain%20Must%20Fall.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -6.5
     },
     {
       "id": "music-7708b2b3d6ce",
@@ -422,7 +474,8 @@
       "artist": "Elton Britt",
       "src": "media/stations/KATOM/Elton%20Britt/Elton%20Britt%20-%20Uranium%20Fever.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -7.2
     },
     {
       "id": "music-f8cf6cbf2773",
@@ -430,7 +483,8 @@
       "artist": "Elvis Presley",
       "src": "media/stations/KATOM/Elvis%20Presley/Elvis%20Presley%20-%20All%20Shook%20Up.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -5.4
     },
     {
       "id": "music-7e43d3a7b0f1",
@@ -438,7 +492,8 @@
       "artist": "Elvis Presley",
       "src": "media/stations/KATOM/Elvis%20Presley/Elvis%20Presley%20-%20Don%27t%20Be%20Cruel.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -5.7
     },
     {
       "id": "music-114fe220f275",
@@ -446,7 +501,8 @@
       "artist": "Elvis Presley",
       "src": "media/stations/KBLK/Elvis%20Presley/Elvis%20Presley%20-%20Heartbreak%20Hotel.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -3.6
     },
     {
       "id": "music-c3bf96eba00d",
@@ -454,7 +510,8 @@
       "artist": "Elvis Presley",
       "src": "media/stations/KATOM/Elvis%20Presley/Elvis%20Presley%20-%20Hound%20Dog.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -8.5
     },
     {
       "id": "music-7ef5561fcfc5",
@@ -462,7 +519,8 @@
       "artist": "Elvis Presley",
       "src": "media/stations/KATOM/Elvis%20Presley/Elvis%20Presley%20-%20Jailhouse%20Rock.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -5.4
     },
     {
       "id": "music-277a7c58799f",
@@ -470,7 +528,8 @@
       "artist": "Elvis Presley",
       "src": "media/stations/KBLK/Elvis%20Presley/Elvis%20Presley%20-%20Love%20Me%20Tender.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -1.8
     },
     {
       "id": "music-a73590f6aef9",
@@ -478,7 +537,8 @@
       "artist": "Elvis Presley",
       "src": "media/stations/KATOM/Elvis%20Presley/Elvis%20Presley%20-%20That%27s%20All%20Right.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -6.3
     },
     {
       "id": "music-71ff09abb324",
@@ -486,7 +546,8 @@
       "artist": "Emmett Miller",
       "src": "media/stations/KGRG/Emmett%20Miller/Emmett%20Miller%20-%20That%27s%20the%20Good%20Ol%27%20Sunny%20South.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 5.7
     },
     {
       "id": "music-0068d316e73b",
@@ -494,7 +555,8 @@
       "artist": "Ernest Tubb",
       "src": "media/stations/KBLK/Ernest%20Tubb/Ernest%20Tubb%20-%20Walking%20the%20Floor%20Over%20You.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 2.4
     },
     {
       "id": "music-e812d560d99b",
@@ -502,7 +564,8 @@
       "artist": "Fats Domino",
       "src": "media/stations/KATOM/Fats%20Domino/Fats%20Domino%20-%20Ain%27t%20That%20a%20Shame.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -8.4
     },
     {
       "id": "music-7179dbdb5154",
@@ -510,7 +573,8 @@
       "artist": "Fats Domino",
       "src": "media/stations/KBLK/Fats%20Domino/Fats%20Domino%20-%20Blue%20Monday.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -7.2
     },
     {
       "id": "music-c746568d9ea8",
@@ -518,7 +582,8 @@
       "artist": "Fats Domino",
       "src": "media/stations/KATOM/Fats%20Domino/Fats%20Domino%20-%20Blueberry%20Hill.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -3.1
     },
     {
       "id": "music-d7aef27dd59c",
@@ -526,7 +591,8 @@
       "artist": "Fats Domino",
       "src": "media/stations/KATOM/Fats%20Domino/Fats%20Domino%20-%20I%27m%20Walkin%27.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -6.5
     },
     {
       "id": "music-08f690bff25b",
@@ -534,7 +600,8 @@
       "artist": "Fats Waller",
       "src": "media/stations/KDEN/Fats%20Waller/Fats%20Waller%20-%20Ain%27t%20Misbehavin%27.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 5.1
     },
     {
       "id": "music-ad74bcc72b57",
@@ -542,7 +609,8 @@
       "artist": "Five by Freddie Slack feat Ella Mae Morse",
       "src": "media/stations/KDEN/Five%20by%20Freddie%20Slack%20feat%20Ella%20Mae%20Morse/Five%20by%20Freddie%20Slack%20feat%20Ella%20Mae%20Morse%20-%20Mister%20Five.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 4.7
     },
     {
       "id": "music-876ff1bcd829",
@@ -550,7 +618,8 @@
       "artist": "Frank Sinatra",
       "src": "media/stations/KDEN/Frank%20Sinatra/Frank%20Sinatra%20-%20Come%20Fly%20With%20Me.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -5.7
     },
     {
       "id": "music-d4897de97f5e",
@@ -558,7 +627,8 @@
       "artist": "Frank Sinatra",
       "src": "media/stations/KDEN/Frank%20Sinatra/Frank%20Sinatra%20-%20High%20Hopes.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -5.6
     },
     {
       "id": "music-9469186d8edd",
@@ -566,7 +636,8 @@
       "artist": "Frank Sinatra",
       "src": "media/stations/KBLK/Frank%20Sinatra/Frank%20Sinatra%20-%20It%20Was%20a%20Very%20Good%20Year.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -5.2
     },
     {
       "id": "music-5889b6e08212",
@@ -574,7 +645,8 @@
       "artist": "Frank Sinatra",
       "src": "media/stations/KDEN/Frank%20Sinatra/Frank%20Sinatra%20-%20Love%20and%20Marriage.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -4.5
     },
     {
       "id": "music-7e899d3f09ac",
@@ -582,7 +654,8 @@
       "artist": "Frank Sinatra",
       "src": "media/stations/KDEN/Frank%20Sinatra/Frank%20Sinatra%20-%20Luck%20Be%20a%20Lady.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -6.1
     },
     {
       "id": "music-5d039171d282",
@@ -590,7 +663,8 @@
       "artist": "Frank Sinatra",
       "src": "media/stations/KBLK/Frank%20Sinatra/Frank%20Sinatra%20-%20One%20For%20My%20Baby%20%28And%20One%20More%20For%20The%20Road%29.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -1.7
     },
     {
       "id": "music-dcd1d9648005",
@@ -598,7 +672,8 @@
       "artist": "Frank Sinatra",
       "src": "media/stations/KDEN/Frank%20Sinatra/Frank%20Sinatra%20-%20That%27s%20Life.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -7.3
     },
     {
       "id": "music-587d10e43028",
@@ -606,7 +681,8 @@
       "artist": "Frank Sinatra",
       "src": "media/stations/KDEN/Frank%20Sinatra/Frank%20Sinatra%20-%20The%20Coffee%20Song.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -3.4
     },
     {
       "id": "music-c19d8bf48c50",
@@ -614,7 +690,8 @@
       "artist": "Frank Sinatra",
       "src": "media/stations/KDEN/Frank%20Sinatra/Frank%20Sinatra%20-%20Witchcraft.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -1.3
     },
     {
       "id": "music-a6e40e24e559",
@@ -622,7 +699,8 @@
       "artist": "Frankie Carle feat. Marjorie Hughes",
       "src": "media/stations/KBLK/Frankie%20Carle%20feat.%20Marjorie%20Hughes/Frankie%20Carle%20feat.%20Marjorie%20Hughes%20-%20One%20More%20Tomorrow.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -2.2
     },
     {
       "id": "music-28e0067e744a",
@@ -630,7 +708,8 @@
       "artist": "Frankie Lymon & the Teenagers",
       "src": "media/stations/KATOM/Frankie%20Lymon%20%26%20the%20Teenagers/Frankie%20Lymon%20%26%20the%20Teenagers%20-%20Why%20Do%20Fools%20Fall%20in%20Love.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -4.6
     },
     {
       "id": "music-39ddcc34a56e",
@@ -638,7 +717,8 @@
       "artist": "Freddie Slack",
       "src": "media/stations/KDEN/Freddie%20Slack/Freddie%20Slack%20-%20Pig%20Foot%20Pete.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 5.8
     },
     {
       "id": "music-7f89a02a744f",
@@ -646,7 +726,8 @@
       "artist": "Freddie Slack",
       "src": "media/stations/KDEN/Freddie%20Slack/Freddie%20Slack%20-%20Two%20Left%20Hands.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 2.5
     },
     {
       "id": "music-96f28a660580",
@@ -654,7 +735,8 @@
       "artist": "Gene Autry",
       "src": "media/stations/KGRG/Gene%20Autry/Gene%20Autry%20-%20Back%20in%20the%20Saddle%20Again.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 3.8
     },
     {
       "id": "music-cf70388321d3",
@@ -662,7 +744,8 @@
       "artist": "Gene Autry",
       "src": "media/stations/KGRG/Gene%20Autry/Gene%20Autry%20-%20Rainbow%20on%20the%20Rio%20Colorado.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 5.7
     },
     {
       "id": "music-a1a511cca3cf",
@@ -670,7 +753,8 @@
       "artist": "Gene Autry",
       "src": "media/stations/KGRG/Gene%20Autry/Gene%20Autry%20-%20When%20It%27s%20Springtime%20in%20the%20Rockies.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -2.8
     },
     {
       "id": "music-4441833af544",
@@ -678,7 +762,8 @@
       "artist": "Gerhard Trede",
       "src": "media/stations/KDEN/Gerhard%20Trede/Gerhard%20Trede%20-%20American%20Swing.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -5.3
     },
     {
       "id": "music-06cfd82d7cc8",
@@ -686,7 +771,8 @@
       "artist": "Gerhard Trede",
       "src": "media/stations/KDEN/Gerhard%20Trede/Gerhard%20Trede%20-%20Fox%20Boogie.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -6.1
     },
     {
       "id": "music-4ccd60e8181f",
@@ -694,7 +780,8 @@
       "artist": "Gerhard Trede",
       "src": "media/stations/KBLK/Gerhard%20Trede/Gerhard%20Trede%20-%20Hallo%20Mister%20X.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -2.8
     },
     {
       "id": "music-876c6808049a",
@@ -702,7 +789,8 @@
       "artist": "Gerhard Trede",
       "src": "media/stations/KDEN/Gerhard%20Trede/Gerhard%20Trede%20-%20Jolly%20Days.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -2.3
     },
     {
       "id": "music-d2f72566dc67",
@@ -710,7 +798,8 @@
       "artist": "Gerhard Trede",
       "src": "media/stations/KDEN/Gerhard%20Trede/Gerhard%20Trede%20-%20Manhattan.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -4.3
     },
     {
       "id": "music-3e7f9a012c2c",
@@ -718,7 +807,8 @@
       "artist": "Gerhard Trede",
       "src": "media/stations/KBLK/Gerhard%20Trede/Gerhard%20Trede%20-%20Slow%20Bounce.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -5.1
     },
     {
       "id": "music-275fe9b23dd7",
@@ -726,7 +816,8 @@
       "artist": "Gerhard Trede",
       "src": "media/stations/KDEN/Gerhard%20Trede/Gerhard%20Trede%20-%20Strahlende%20Trompete.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -4.6
     },
     {
       "id": "music-77762fba0e81",
@@ -734,7 +825,8 @@
       "artist": "Gerhard Trede",
       "src": "media/stations/KDEN/Gerhard%20Trede/Gerhard%20Trede%20-%20Von%20Spanien%20Nach%20S%C3%BCdamerika.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -3.8
     },
     {
       "id": "music-24547a9dba6a",
@@ -742,7 +834,8 @@
       "artist": "Glenn Miller",
       "src": "media/stations/KDEN/Glenn%20Miller/Glenn%20Miller%20-%20Jukebox%20Saturday%20Night.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -3.2
     },
     {
       "id": "music-fd00b91e2146",
@@ -750,7 +843,8 @@
       "artist": "Guy Lombardo and His Royal Canadians",
       "src": "media/stations/KGRG/Guy%20Lombardo%20and%20His%20Royal%20Canadians/Guy%20Lombardo%20and%20His%20Royal%20Canadians%20-%20Hills%20of%20Colorado.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -2.8
     },
     {
       "id": "music-4c466c3a86ea",
@@ -758,7 +852,8 @@
       "artist": "Guy Mitchell",
       "src": "media/stations/KBLK/Guy%20Mitchell/Guy%20Mitchell%20-%20Heartaches%20by%20the%20Number.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 1.5
     },
     {
       "id": "music-82ddfef7ea6e",
@@ -766,7 +861,8 @@
       "artist": "Hank Williams",
       "src": "media/stations/KBLK/Hank%20Williams/Hank%20Williams%20-%20Lost%20Highway.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -4.7
     },
     {
       "id": "music-1f20e61981fd",
@@ -774,7 +870,8 @@
       "artist": "Harry McClintock",
       "src": "media/stations/KGRG/Harry%20McClintock/Harry%20McClintock%20-%20Big%20Rock%20Candy%20Mountains.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -2.1
     },
     {
       "id": "music-3d7a6541bfcd",
@@ -782,7 +879,8 @@
       "artist": "Helen Forrest",
       "src": "media/stations/KBLK/Helen%20Forrest/Helen%20Forrest%20-%20Mad%20About%20the%20Boy.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -1.6
     },
     {
       "id": "music-10bc97b9a877",
@@ -790,7 +888,8 @@
       "artist": "Henry King",
       "src": "media/stations/KBLK/Henry%20King/Henry%20King%20-%20Just%20a%20Fair%20Weather%20Friend.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 6.1
     },
     {
       "id": "music-05344bfd5aa6",
@@ -798,7 +897,8 @@
       "artist": "Hoyle Nix and His West Texas Cowboys",
       "src": "media/stations/KGRG/Hoyle%20Nix%20and%20His%20West%20Texas%20Cowboys/Hoyle%20Nix%20and%20His%20West%20Texas%20Cowboys%20-%20Coming%20Down%20from%20Denver.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -5
     },
     {
       "id": "music-c2b072b69d62",
@@ -806,7 +906,8 @@
       "artist": "Isham Jones",
       "src": "media/stations/KDEN/Isham%20Jones/Isham%20Jones%20-%20Doin%27%20the%20Uptown%20Lowdown.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 6.3
     },
     {
       "id": "music-06b17c578685",
@@ -814,7 +915,8 @@
       "artist": "Jack Guthrie and His Oklahomans",
       "src": "media/stations/KGRG/Jack%20Guthrie%20and%20His%20Oklahomans/Jack%20Guthrie%20and%20His%20Oklahomans%20-%20Colorado%20Blues.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -7.9
     },
     {
       "id": "music-fa70c5b0478b",
@@ -822,7 +924,8 @@
       "artist": "Jack Shaindlin",
       "src": "media/stations/KDEN/Jack%20Shaindlin/Jack%20Shaindlin%20-%20I%27m%20Tickled%20Pink.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -1.5
     },
     {
       "id": "music-5ed61c26e8ab",
@@ -830,7 +933,8 @@
       "artist": "Jack Shaindlin",
       "src": "media/stations/KATOM/Jack%20Shaindlin/Jack%20Shaindlin%20-%20Let%27s%20Go%20Sunning.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": 0.8
     },
     {
       "id": "music-59ed1d440ab7",
@@ -838,7 +942,8 @@
       "artist": "Jeff Hooper",
       "src": "media/stations/KDEN/Jeff%20Hooper/Jeff%20Hooper%20-%20Where%20Have%20You%20Been%20All%20My%20Life-.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 9.9
     },
     {
       "id": "music-aba53aa97de7",
@@ -846,7 +951,8 @@
       "artist": "Jerry Irby",
       "src": "media/stations/KBLK/Jerry%20Irby/Jerry%20Irby%20-%20Answer%20to%20Drivin%27%20Nails%20in%20My%20Coffin.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 2.9
     },
     {
       "id": "music-666db0e79958",
@@ -854,7 +960,8 @@
       "artist": "Jerry Irby & His Texas Ranchers",
       "src": "media/stations/KGRG/Jerry%20Irby%20%26%20His%20Texas%20Ranchers/Jerry%20Irby%20%26%20His%20Texas%20Ranchers%20-%20Great%20Long%20Pistol.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 2.9
     },
     {
       "id": "music-91622e210166",
@@ -862,7 +969,8 @@
       "artist": "Jerry Lee Lewis",
       "src": "media/stations/KATOM/Jerry%20Lee%20Lewis/Jerry%20Lee%20Lewis%20-%20Great%20Balls%20Of%20Fire.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -2.4
     },
     {
       "id": "music-6e0d4b252d60",
@@ -870,7 +978,8 @@
       "artist": "Jo Stafford",
       "src": "media/stations/KBLK/Jo%20Stafford/Jo%20Stafford%20-%20You%20Belong%20To%20Me.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -0.7
     },
     {
       "id": "music-5d7d1458ef18",
@@ -878,7 +987,8 @@
       "artist": "John Denver",
       "src": "media/stations/KGRG/John%20Denver/John%20Denver%20-%20I%20Guess%20He%27d%20Rather%20Be%20in%20Colorado.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -3.8
     },
     {
       "id": "music-211e3b031598",
@@ -886,7 +996,8 @@
       "artist": "John Denver",
       "src": "media/stations/KGRG/John%20Denver/John%20Denver%20-%20Rocky%20Mountain%20High.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -3.3
     },
     {
       "id": "music-91301d41e858",
@@ -894,7 +1005,8 @@
       "artist": "Johnny Bond",
       "src": "media/stations/KGRG/Johnny%20Bond/Johnny%20Bond%20-%20Stars%20of%20the%20Midnight%20Range.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -4.9
     },
     {
       "id": "music-cdff6670dd54",
@@ -902,7 +1014,8 @@
       "artist": "Johnny Cash",
       "src": "media/stations/KBLK/Johnny%20Cash/Johnny%20Cash%20-%20Folsom%20Prison%20Blues.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -3.1
     },
     {
       "id": "music-e1dfa6e3f2a8",
@@ -910,7 +1023,8 @@
       "artist": "Johnny Cash",
       "src": "media/stations/KGRG/Johnny%20Cash/Johnny%20Cash%20-%20I%20Walk%20the%20Line.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -1.2
     },
     {
       "id": "music-b99b769bd8e3",
@@ -918,7 +1032,8 @@
       "artist": "Johnny Long",
       "src": "media/stations/KBLK/Johnny%20Long/Johnny%20Long%20-%20In%20A%20Shanty%20In%20Old%20Shanty%20Town.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 5.7
     },
     {
       "id": "music-d7ce74a6bfd8",
@@ -926,7 +1041,8 @@
       "artist": "Johnny Mercer & The Pied Pipers",
       "src": "media/stations/KDEN/Johnny%20Mercer%20%26%20The%20Pied%20Pipers/Johnny%20Mercer%20%26%20The%20Pied%20Pipers%20-%20Personality.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 2.2
     },
     {
       "id": "music-3467f4d5ba10",
@@ -934,7 +1050,8 @@
       "artist": "Katie Thompson",
       "src": "media/stations/KBLK/Katie%20Thompson/Katie%20Thompson%20-%20I%27m%20So%20Blue.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -2.9
     },
     {
       "id": "music-d3227d82db8d",
@@ -942,7 +1059,8 @@
       "artist": "Kay Kyser",
       "src": "media/stations/KATOM/Kay%20Kyser/Kay%20Kyser%20-%20Praise%20the%20Lord%20and%20Pass%20the%20Ammunition.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": 6.3
     },
     {
       "id": "music-9fe1523f502a",
@@ -950,7 +1068,8 @@
       "artist": "Les Paul & Mary Ford",
       "src": "media/stations/KDEN/Les%20Paul%20%26%20Mary%20Ford/Les%20Paul%20%26%20Mary%20Ford%20-%20How%20High%20the%20Moon.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -2.7
     },
     {
       "id": "music-92e9dc99b8df",
@@ -958,7 +1077,8 @@
       "artist": "Little Richard",
       "src": "media/stations/KATOM/Little%20Richard/Little%20Richard%20-%20Tutti%20Frutti.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -5.1
     },
     {
       "id": "music-1f74c4af4fe1",
@@ -966,7 +1086,8 @@
       "artist": "Lost Weekend Western Swing Band",
       "src": "media/stations/KBLK/Lost%20Weekend%20Western%20Swing%20Band/Lost%20Weekend%20Western%20Swing%20Band%20-%20In%20the%20Shadow%20of%20the%20Valley.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -4.1
     },
     {
       "id": "music-05590cc27625",
@@ -974,7 +1095,8 @@
       "artist": "Lost Weekend Western Swing Band",
       "src": "media/stations/KGRG/Lost%20Weekend%20Western%20Swing%20Band/Lost%20Weekend%20Western%20Swing%20Band%20-%20Let%27s%20Ride%20into%20the%20Sunset%20Together.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 10.7
     },
     {
       "id": "music-ad9a71fb9ac9",
@@ -982,7 +1104,8 @@
       "artist": "Lost Weekend Western Swing Band feat. Tony Marcus",
       "src": "media/stations/KGRG/Lost%20Weekend%20Western%20Swing%20Band%20feat.%20Tony%20Marcus/Lost%20Weekend%20Western%20Swing%20Band%20feat.%20Tony%20Marcus%20-%20Lone%20Star.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -0.3
     },
     {
       "id": "music-df45b40e2332",
@@ -990,7 +1113,8 @@
       "artist": "Louis Armstrong",
       "src": "media/stations/KDEN/Louis%20Armstrong/Louis%20Armstrong%20-%20A%20Kiss%20To%20Build%20A%20Dream%20On.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -1.8
     },
     {
       "id": "music-08191f4afed6",
@@ -998,7 +1122,8 @@
       "artist": "Louis Jordan",
       "src": "media/stations/KATOM/Louis%20Jordan/Louis%20Jordan%20-%20Keep%20a%20Knockin%27.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": 0.9
     },
     {
       "id": "music-884a58436f24",
@@ -1006,7 +1131,8 @@
       "artist": "Louis Jordan",
       "src": "media/stations/KATOM/Louis%20Jordan/Louis%20Jordan%20-%20Salt%20Pork%20West%20Virginia.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": 3
     },
     {
       "id": "music-7e098569a063",
@@ -1014,7 +1140,8 @@
       "artist": "Marty Robbins",
       "src": "media/stations/KGRG/Marty%20Robbins/Marty%20Robbins%20-%20Big%20Iron.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -5.7
     },
     {
       "id": "music-7a4e60af59d8",
@@ -1022,7 +1149,8 @@
       "artist": "Marty Robbins",
       "src": "media/stations/KGRG/Marty%20Robbins/Marty%20Robbins%20-%20El%20Paso.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -4.8
     },
     {
       "id": "music-ee102ed70b72",
@@ -1030,7 +1158,8 @@
       "artist": "Marty Robbins",
       "src": "media/stations/KGRG/Marty%20Robbins/Marty%20Robbins%20-%20Running%20Gun.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -4.4
     },
     {
       "id": "music-cffefa98eddf",
@@ -1038,7 +1167,8 @@
       "artist": "Marty Robbins",
       "src": "media/stations/KGRG/Marty%20Robbins/Marty%20Robbins%20-%20The%20Master%27s%20Call.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -4.5
     },
     {
       "id": "music-653d290d2ab0",
@@ -1046,7 +1176,8 @@
       "artist": "Marty Robbins",
       "src": "media/stations/KBLK/Marty%20Robbins/Marty%20Robbins%20-%20They%27re%20Hanging%20Me%20Tonight.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -2.3
     },
     {
       "id": "music-fe1d33974f43",
@@ -1054,7 +1185,8 @@
       "artist": "Milton Brown",
       "src": "media/stations/KGRG/Milton%20Brown/Milton%20Brown%20-%20Keep%20a%20Knockin%27.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 3.3
     },
     {
       "id": "music-5482011c4fdb",
@@ -1062,7 +1194,8 @@
       "artist": "Nat King Cole",
       "src": "media/stations/KDEN/Nat%20King%20Cole/Nat%20King%20Cole%20-%20Mona%20Lisa.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -5.3
     },
     {
       "id": "music-1be35fc8d7f1",
@@ -1070,7 +1203,8 @@
       "artist": "Nat King Cole",
       "src": "media/stations/KDEN/Nat%20King%20Cole/Nat%20King%20Cole%20-%20Orange%20Colored%20Sky%20%5BN9GcD7RGtV0%5D.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 4.5
     },
     {
       "id": "music-a9eadd52db69",
@@ -1078,7 +1212,8 @@
       "artist": "Patsy Montana",
       "src": "media/stations/KGRG/Patsy%20Montana/Patsy%20Montana%20-%20I%20Didn%27t%20Know%20The%20Gun%20Was%20Loaded.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 4.5
     },
     {
       "id": "music-42df36e902ff",
@@ -1086,7 +1221,8 @@
       "artist": "Patsy Montana",
       "src": "media/stations/KGRG/Patsy%20Montana/Patsy%20Montana%20-%20I%20Want%20to%20Be%20a%20Cowboy%27s%20Sweetheart.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -2.3
     },
     {
       "id": "music-ddd5574681ea",
@@ -1094,7 +1230,8 @@
       "artist": "Patti Page",
       "src": "media/stations/KGRG/Patti%20Page/Patti%20Page%20-%20Tennessee%20Waltz.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -3.5
     },
     {
       "id": "music-f1f26922430d",
@@ -1102,7 +1239,8 @@
       "artist": "Peggy Lee",
       "src": "media/stations/KBLK/Peggy%20Lee/Peggy%20Lee%20-%20Johnny%20Guitar.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -2.2
     },
     {
       "id": "music-b72c487fca02",
@@ -1110,7 +1248,8 @@
       "artist": "Peggy Lee",
       "src": "media/stations/KBLK/Peggy%20Lee/Peggy%20Lee%20-%20Why%20Don%27t%20You%20Do%20Right.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 0
     },
     {
       "id": "music-2bc28b03aecd",
@@ -1118,7 +1257,8 @@
       "artist": "Pete Thomas",
       "src": "media/stations/KBLK/Pete%20Thomas/Pete%20Thomas%20-%20Sit%20and%20Dream.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 10.6
     },
     {
       "id": "music-80ccec05b324",
@@ -1126,7 +1266,8 @@
       "artist": "Ray Charles",
       "src": "media/stations/KATOM/Ray%20Charles/Ray%20Charles%20-%20What%27d%20I%20Say.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -7.2
     },
     {
       "id": "music-2dccff853bee",
@@ -1134,7 +1275,8 @@
       "artist": "Ray Smith",
       "src": "media/stations/KATOM/Ray%20Smith/Ray%20Smith%20-%20Right%20Behind%20You%20Baby.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -6.9
     },
     {
       "id": "music-9232796a818f",
@@ -1142,7 +1284,8 @@
       "artist": "Red Foley",
       "src": "media/stations/KGRG/Red%20Foley/Red%20Foley%20-%20Chattanoogie%20Shoe%20Shine%20Boy.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 0
     },
     {
       "id": "music-038507280713",
@@ -1150,7 +1293,8 @@
       "artist": "Ritchie Valens",
       "src": "media/stations/KATOM/Ritchie%20Valens/Ritchie%20Valens%20-%20La%20Bamba.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -9
     },
     {
       "id": "music-674d240d3a3a",
@@ -1158,7 +1302,8 @@
       "artist": "Roy Acuff",
       "src": "media/stations/KGRG/Roy%20Acuff/Roy%20Acuff%20-%20Wabash%20Cannonball.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -2.4
     },
     {
       "id": "music-ea9e4a7a343c",
@@ -1166,7 +1311,8 @@
       "artist": "Roy Brown",
       "src": "media/stations/KATOM/Roy%20Brown/Roy%20Brown%20-%20Butcher%20Pete%20Part%201.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": 2.4
     },
     {
       "id": "music-9e690ae0ef9d",
@@ -1174,7 +1320,8 @@
       "artist": "Roy Brown",
       "src": "media/stations/KATOM/Roy%20Brown/Roy%20Brown%20-%20Butcher%20Pete%2C%20Part%202.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -6.8
     },
     {
       "id": "music-cf01a8db90dc",
@@ -1182,7 +1329,8 @@
       "artist": "Roy Brown",
       "src": "media/stations/KATOM/Roy%20Brown/Roy%20Brown%20-%20Good%20Rocking%20Tonight.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -1.6
     },
     {
       "id": "music-4cae040a1b63",
@@ -1190,7 +1338,8 @@
       "artist": "Roy Brown",
       "src": "media/stations/KATOM/Roy%20Brown/Roy%20Brown%20-%20Mighty%20Mighty%20Man.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -3
     },
     {
       "id": "music-c5e0b97ba68c",
@@ -1198,7 +1347,8 @@
       "artist": "Roy Rogers",
       "src": "media/stations/KGRG/Roy%20Rogers/Roy%20Rogers%20-%20Colorado%20Sunset.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -9
     },
     {
       "id": "music-16af7d97ac61",
@@ -1206,7 +1356,8 @@
       "artist": "Roy Rogers & Sons of the Pioneers",
       "src": "media/stations/KGRG/Roy%20Rogers%20%26%20Sons%20of%20the%20Pioneers/Roy%20Rogers%20%26%20Sons%20of%20the%20Pioneers%20-%20Tumbling%20Tumbleweeds.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -1.4
     },
     {
       "id": "music-a572985ba18a",
@@ -1214,7 +1365,8 @@
       "artist": "Sheldon Allman",
       "src": "media/stations/KATOM/Sheldon%20Allman/Sheldon%20Allman%20-%20Crawl%20Out%20Through%20the%20Fallout.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -8.5
     },
     {
       "id": "music-de18c7fce2d9",
@@ -1222,7 +1374,8 @@
       "artist": "Shorty Thompson and His Saddle Rocking Rhythm",
       "src": "media/stations/KGRG/Shorty%20Thompson%20and%20His%20Saddle%20Rocking%20Rhythm/Shorty%20Thompson%20and%20His%20Saddle%20Rocking%20Rhythm%20-%20Colorado%20Rose.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -0.7
     },
     {
       "id": "music-273937ec4429",
@@ -1230,7 +1383,8 @@
       "artist": "Sid Phillips",
       "src": "media/stations/KDEN/Sid%20Phillips/Sid%20Phillips%20-%20Boogie%20Man.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -2.9
     },
     {
       "id": "music-483897331970",
@@ -1238,7 +1392,8 @@
       "artist": "Skeeter Davis",
       "src": "media/stations/KBLK/Skeeter%20Davis/Skeeter%20Davis%20-%20The%20End%20of%20the%20World.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -1.9
     },
     {
       "id": "music-a489763074d9",
@@ -1246,7 +1401,8 @@
       "artist": "Sons of the Pioneers",
       "src": "media/stations/KGRG/Sons%20of%20the%20Pioneers/Sons%20of%20the%20Pioneers%20-%20Blue%20Shadows%20on%20the%20Trail.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -6.4
     },
     {
       "id": "music-cbea73d02301",
@@ -1254,7 +1410,8 @@
       "artist": "Sons of the Pioneers",
       "src": "media/stations/KGRG/Sons%20of%20the%20Pioneers/Sons%20of%20the%20Pioneers%20-%20Cool%20Water.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -0.2
     },
     {
       "id": "music-be466c8c9504",
@@ -1262,7 +1419,8 @@
       "artist": "Sons of the Pioneers",
       "src": "media/stations/KGRG/Sons%20of%20the%20Pioneers/Sons%20of%20the%20Pioneers%20-%20Ghost%20Riders%20in%20the%20Sky.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 6.8
     },
     {
       "id": "music-72fbb073bc5b",
@@ -1270,7 +1428,8 @@
       "artist": "Spank",
       "src": "media/stations/KGRG/Spank/Spank%20-%20Take%20Me%20Home%2C%20Country%20Roads.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 1.6
     },
     {
       "id": "music-1687a415d9bd",
@@ -1278,7 +1437,8 @@
       "artist": "Tennessee Ernie Ford",
       "src": "media/stations/KBLK/Tennessee%20Ernie%20Ford/Tennessee%20Ernie%20Ford%20-%20Dark%20as%20a%20Dungeon.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 7.3
     },
     {
       "id": "music-a6f4af833fa1",
@@ -1286,7 +1446,8 @@
       "artist": "Tennessee Ernie Ford",
       "src": "media/stations/KGRG/Tennessee%20Ernie%20Ford/Tennessee%20Ernie%20Ford%20-%20Shenandoah.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 3.7
     },
     {
       "id": "music-cc9a61678a35",
@@ -1294,7 +1455,8 @@
       "artist": "Tennessee Ernie Ford",
       "src": "media/stations/KBLK/Tennessee%20Ernie%20Ford/Tennessee%20Ernie%20Ford%20-%20Sixteen%20Tons.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 1.7
     },
     {
       "id": "music-e3b36eeb1854",
@@ -1302,7 +1464,8 @@
       "artist": "Tex Beneke feat. Claire Chatwin",
       "src": "media/stations/KDEN/Tex%20Beneke%20feat.%20Claire%20Chatwin/Tex%20Beneke%20feat.%20Claire%20Chatwin%20-%20A%20Wonderful%20Guy.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": -4.6
     },
     {
       "id": "music-5652ebe1b101",
@@ -1310,7 +1473,8 @@
       "artist": "Tex Ritter",
       "src": "media/stations/KGRG/Tex%20Ritter/Tex%20Ritter%20-%20High%20Noon%20%28Do%20Not%20Forsake%20Me%2C%20Oh%20My%20Darlin%27%29.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 7.9
     },
     {
       "id": "music-321d40d21736",
@@ -1318,7 +1482,8 @@
       "artist": "The Andrews Sisters",
       "src": "media/stations/KDEN/The%20Andrews%20Sisters/The%20Andrews%20Sisters%20-%20Straighten%20Up%20and%20Fly%20Right.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 0.3
     },
     {
       "id": "music-587fc466fcdc",
@@ -1326,7 +1491,8 @@
       "artist": "The Beach Boys",
       "src": "media/stations/KATOM/The%20Beach%20Boys/The%20Beach%20Boys%20-%20Wouldn%27t%20It%20Be%20Nice.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -1.4
     },
     {
       "id": "music-95ba4258ae18",
@@ -1334,7 +1500,8 @@
       "artist": "The Champs",
       "src": "media/stations/KATOM/The%20Champs/The%20Champs%20-%20Tequila.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -1.3
     },
     {
       "id": "music-69e484c07d0b",
@@ -1342,7 +1509,8 @@
       "artist": "The Chordettes",
       "src": "media/stations/KATOM/The%20Chordettes/The%20Chordettes%20-%20Mr.%20Sandman.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": 0.9
     },
     {
       "id": "music-b0e1b1fa2735",
@@ -1350,7 +1518,8 @@
       "artist": "The Essential Jazz Masters",
       "src": "media/stations/KDEN/The%20Essential%20Jazz%20Masters/The%20Essential%20Jazz%20Masters%20-%20Slow%20Summer%20Swing.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 5.7
     },
     {
       "id": "music-56cc7d6d8cb8",
@@ -1358,7 +1527,8 @@
       "artist": "The Everly Brothers",
       "src": "media/stations/KATOM/The%20Everly%20Brothers/The%20Everly%20Brothers%20-%20All%20I%20Have%20to%20Do%20Is%20Dream.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -0.9
     },
     {
       "id": "music-aaf16a8eb192",
@@ -1366,7 +1536,8 @@
       "artist": "The Five Stars",
       "src": "media/stations/KATOM/The%20Five%20Stars/The%20Five%20Stars%20-%20Atom%20Bomb%20Baby.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -0.9
     },
     {
       "id": "music-0c102925e144",
@@ -1374,7 +1545,8 @@
       "artist": "The Flamingos",
       "src": "media/stations/KBLK/The%20Flamingos/The%20Flamingos%20-%20I%20Only%20Have%20Eyes%20For%20You.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 7.1
     },
     {
       "id": "music-45e9efd94e4d",
@@ -1382,7 +1554,8 @@
       "artist": "The Flying Burrito Brothers",
       "src": "media/stations/KGRG/The%20Flying%20Burrito%20Brothers/The%20Flying%20Burrito%20Brothers%20-%20Colorado.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -3.3
     },
     {
       "id": "music-e5d126d753c1",
@@ -1390,7 +1563,8 @@
       "artist": "The Ink Spots",
       "src": "media/stations/KBLK/The%20Ink%20Spots/The%20Ink%20Spots%20-%20I%20Don%27t%20Want%20to%20Set%20the%20World%20on%20Fire.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 4
     },
     {
       "id": "music-f49e839d4dfa",
@@ -1398,7 +1572,8 @@
       "artist": "The Ink Spots",
       "src": "media/stations/KBLK/The%20Ink%20Spots/The%20Ink%20Spots%20-%20It%27s%20a%20Sin%20to%20Tell%20a%20Lie.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -4.2
     },
     {
       "id": "music-6571956f5544",
@@ -1406,7 +1581,8 @@
       "artist": "The Ink Spots",
       "src": "media/stations/KBLK/The%20Ink%20Spots/The%20Ink%20Spots%20-%20It%27s%20All%20Over%20But%20The%20Crying%20%5B3jM2s34GrfA%5D.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -1
     },
     {
       "id": "music-9204513b8c97",
@@ -1414,7 +1590,8 @@
       "artist": "The Ink Spots",
       "src": "media/stations/KBLK/The%20Ink%20Spots/The%20Ink%20Spots%20-%20Maybe%20%5B75A0EF83%5D.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -2.8
     },
     {
       "id": "music-17f24e36c032",
@@ -1422,7 +1599,8 @@
       "artist": "The Ink Spots",
       "src": "media/stations/KBLK/The%20Ink%20Spots/The%20Ink%20Spots%20-%20We%20Three.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": 6.2
     },
     {
       "id": "music-5ab06a9209d1",
@@ -1430,7 +1608,8 @@
       "artist": "The Penguins",
       "src": "media/stations/KATOM/The%20Penguins/The%20Penguins%20-%20Earth%20Angel.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -3.7
     },
     {
       "id": "music-6fa9fd7ddb77",
@@ -1438,7 +1617,8 @@
       "artist": "The Ranch Boys",
       "src": "media/stations/KGRG/The%20Ranch%20Boys/The%20Ranch%20Boys%20-%20Colorado%20Memories.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -1
     },
     {
       "id": "music-770a49a47196",
@@ -1446,7 +1626,8 @@
       "artist": "The Roues Brothers",
       "src": "media/stations/KGRG/The%20Roues%20Brothers/The%20Roues%20Brothers%20-%20%28You%20Let%20the%20Blues%20Move%20In%29%20Now%20I%27m%20Movin%27%20Out.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": -8.3
     },
     {
       "id": "music-e0a002ed797b",
@@ -1454,7 +1635,8 @@
       "artist": "The Three Suns",
       "src": "media/stations/KBLK/The%20Three%20Suns/The%20Three%20Suns%20-%20Worry%20Worry%20Worry.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -6.2
     },
     {
       "id": "music-420dfa4a7174",
@@ -1462,7 +1644,8 @@
       "artist": "The Weavers & Gordon Jenkins",
       "src": "media/stations/KBLK/The%20Weavers%20%26%20Gordon%20Jenkins/The%20Weavers%20%26%20Gordon%20Jenkins%20-%20Goodnight%20Irene.mp3",
       "duration": 180,
-      "station": "KBLK"
+      "station": "KBLK",
+      "gain": -2
     },
     {
       "id": "music-5506ac066f88",
@@ -1470,7 +1653,8 @@
       "artist": "Todd Rhodes & His Toddlers feat. Connie Allen",
       "src": "media/stations/KATOM/Todd%20Rhodes%20%26%20His%20Toddlers%20feat.%20Connie%20Allen/Todd%20Rhodes%20%26%20His%20Toddlers%20feat.%20Connie%20Allen%20-%20Rocket%2069.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -6.2
     },
     {
       "id": "music-02b73691d550",
@@ -1478,7 +1662,8 @@
       "artist": "Tommy Dorsey",
       "src": "media/stations/KDEN/Tommy%20Dorsey/Tommy%20Dorsey%20-%20Opus%20One.mp3",
       "duration": 180,
-      "station": "KDEN"
+      "station": "KDEN",
+      "gain": 10.7
     },
     {
       "id": "music-ea51f3682902",
@@ -1486,7 +1671,8 @@
       "artist": "Townes Van Zandt",
       "src": "media/stations/KGRG/Townes%20Van%20Zandt/Townes%20Van%20Zandt%20-%20Colorado%20Girl.mp3",
       "duration": 180,
-      "station": "KGRG"
+      "station": "KGRG",
+      "gain": 1.5
     },
     {
       "id": "music-ec44586fcfc9",
@@ -1494,7 +1680,8 @@
       "artist": "Warren Smith",
       "src": "media/stations/KATOM/Warren%20Smith/Warren%20Smith%20-%20Uranium%20Rock.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -6.3
     },
     {
       "id": "music-a7423b7a8c12",
@@ -1502,7 +1689,8 @@
       "artist": "Wynonie Harris",
       "src": "media/stations/KATOM/Wynonie%20Harris/Wynonie%20Harris%20-%20Grandma%20Plays%20the%20Numbers.mp3",
       "duration": 180,
-      "station": "KATOM"
+      "station": "KATOM",
+      "gain": -4.9
     }
   ],
   "combat": [
@@ -1511,14 +1699,16 @@
       "title": "Raiders at the Pass",
       "artist": "RMR Battle Orchestra Â· original demo combat cue",
       "src": "media/raiders-at-the-pass.mp3",
-      "duration": 28
+      "duration": 28,
+      "gain": 6.5
     },
     {
       "id": "last-stand-at-the-dam",
       "title": "Last Stand at the Dam",
       "artist": "RMR Battle Orchestra Â· original demo combat cue",
       "src": "media/last-stand-at-the-dam.mp3",
-      "duration": 30
+      "duration": 30,
+      "gain": 6.8
     }
   ],
   "announcements": [
@@ -1527,63 +1717,72 @@
       "title": "Station Identification",
       "artist": "Demo station ID — replace with any recorded announcement or audio cue",
       "src": "media/station-ident.mp3",
-      "duration": 6
+      "duration": 6,
+      "gain": 1.1
     },
     {
       "id": "honey-oct-18-pm-lights-in-georgetown",
       "title": "Oct 18 PM - Lights in Georgetown",
       "artist": "Honey · Denver Radio",
       "src": "media/announcements/honey/01-Honey-Oct-18-PM-Lights-in-Georgetown.mp3",
-      "duration": 17.83
+      "duration": 17.83,
+      "gain": 2.5
     },
     {
       "id": "honey-oct-20-pm-vale-files-from-dumont",
       "title": "Oct 20 PM - Vale Files from Dumont",
       "artist": "Honey · Denver Radio",
       "src": "media/announcements/honey/02-Honey-Oct-20-PM-Vale-Files-from-Dumont.mp3",
-      "duration": 29.79
+      "duration": 29.79,
+      "gain": 2.2
     },
     {
       "id": "honey-oct-21-am-the-ghost-at-red-rocket",
       "title": "Oct 21 AM - The Ghost at Red Rocket",
       "artist": "Honey · Denver Radio",
       "src": "media/announcements/honey/03-Honey-Oct-21-AM-The-Ghost-at-Red-Rocket.mp3",
-      "duration": 20.58
+      "duration": 20.58,
+      "gain": 2.4
     },
     {
       "id": "honey-oct-24-pm-whos-buying",
       "title": "Oct 24 PM - Who's Buying",
       "artist": "Honey · Denver Radio",
       "src": "media/announcements/honey/04-Honey-Oct-24-PM-Whos-Buying.mp3",
-      "duration": 17.39
+      "duration": 17.39,
+      "gain": 2.4
     },
     {
       "id": "honey-oct-27-pm-a-table-at-patricks",
       "title": "Oct 27 PM - A Table at Patrick's",
       "artist": "Honey · Denver Radio",
       "src": "media/announcements/honey/05-Honey-Oct-27-PM-A-Table-at-Patricks.mp3",
-      "duration": 20.24
+      "duration": 20.24,
+      "gain": 2.4
     },
     {
       "id": "honey-council-ncr-priority",
       "title": "Council - NCR Priority",
       "artist": "Honey · Denver Radio",
       "src": "media/announcements/honey/06-Honey-Council-NCR-Priority.mp3",
-      "duration": 10.36
+      "duration": 10.36,
+      "gain": 2.4
     },
     {
       "id": "honey-council-clinic-retained",
       "title": "Council - Clinic Retained",
       "artist": "Honey · Denver Radio",
       "src": "media/announcements/honey/07-Honey-Council-Clinic-Retained.mp3",
-      "duration": 10.46
+      "duration": 10.46,
+      "gain": 2.4
     },
     {
       "id": "honey-council-shared-schedule",
       "title": "Council - Shared Schedule",
       "artist": "Honey · Denver Radio",
       "src": "media/announcements/honey/08-Honey-Council-Shared-Schedule.mp3",
-      "duration": 11.45
+      "duration": 11.45,
+      "gain": 1.8
     }
   ],
   "ambience": [
