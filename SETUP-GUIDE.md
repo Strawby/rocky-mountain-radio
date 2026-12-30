@@ -119,7 +119,7 @@ Commit the edited `config.js` to GitHub, let Pages redeploy, then refresh your w
 ```
 
 4. Use a unique `id`, an accurate `duration` (seconds), and the exact case-sensitive file path. The browser will use the MP3's real duration once it loads.
-5. Commit `playlist.json`. Refresh **all** players' pages after redeployment, ideally between sessions.
+5. Commit `playlist.json`. After redeployment, reload the GM's page. Players' pages find the new track by themselves when you broadcast it.
 
 Track categories in `playlist.json`:
 
@@ -154,6 +154,7 @@ You may replace the included demo songs with your own licensed or original files
 | New combat MP3 gives silence | Open its GitHub Pages file URL directly; check exact filename and case |
 | Ambient sound stops when radio pauses | Reload the newest files and make sure ambience was started from **Ambient environment**, not the radio music list |
 | Radio does not auto-advance | Keep the GM browser tab active; browsers may suspend background audio on sleeping devices |
+| "This page does not know the current recording yet" | The track wasn't in `playlist.json` when the page looked. Wait for the Pages deployment to finish, then reload that page |
 | Changes don't appear | Wait for Pages deployment, reload, and check that the latest `playlist.json` is served |
 | `file://` won't load | Use a local HTTP server (`python -m http.server 8000`) or GitHub Pages |
 

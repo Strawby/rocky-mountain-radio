@@ -110,7 +110,7 @@ Commit/upload your edited `config.js` to GitHub, then refresh the deployed page.
    ```
 
 4. Set `duration` to the **audio's length in seconds** (it is used for progress/automatic next-track). Browser metadata takes priority after the audio loads. Use unique IDs. Commit and push the media file **and** `playlist.json`.
-5. Have everyone refresh the page after changing the playlist, ideally between sessions.
+5. Pages that are already open load `playlist.json` again by themselves the first time you broadcast a track they don't know. Reload the GM's page once, so the new track is in your own list. A listener whose page still can't find it is told to reload.
 
 You can also use absolute HTTPS URLs to directly hosted MP3/OGG files, but they should be playable in browsers and support seeking. A YouTube page URL will **not** work as an HTML audio source. Avoid including material you don't have rights to redistribute—GitHub Pages is publicly accessible.
 

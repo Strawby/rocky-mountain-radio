@@ -94,24 +94,59 @@ const updateConnection = (label, online = false, offline = false) => {
   $('connectionBadge').classList.toggle('offline', offline);
 };
 
-async function loadLibrary() {
+// quiet: a later look at the file. If it fails, the tracks already loaded stay as they are.
+async function loadLibrary(quiet = false) {
   try {
     const response = await fetch('./playlist.json', { cache: 'no-store' });
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
+    const loaded = {};
     for (const kind of ['music', 'combat', 'announcements', 'ambience']) {
       if (!Array.isArray(data[kind])) throw new Error(`playlist.json must contain a ${kind} array`);
       const ids = new Set();
-      library[kind] = data[kind].filter((t) => {
+      loaded[kind] = data[kind].filter((t) => {
         if (typeof t.id !== 'string' || typeof t.src !== 'string' || !t.id || !t.src || ids.has(t.id)) return false;
         ids.add(t.id); return true;
       });
     }
+    library = loaded;
     renderLibrary();
   } catch (error) {
+    if (quiet) { console.warn('Could not reload playlist.json', error); return; }
     notify('Could not load playlist.json. Serve the folder over HTTP (see README).');
     hint(`Playlist load error: ${error.message}`, true);
   }
+}
+
+// Tracks added after this page was opened. The GM can broadcast one before this page has heard of it, so
+// playlist.json is loaded again, once per track. Each layer looks for its own and leaves the other alone.
+const LOST = 'This page does not know the current recording yet. Reload the page, then press TUNE IN again.';
+const TUNED = 'You are tuned in. GM controls the broadcast.';
+const layers = {
+  radio: { id: () => (state && state.mode !== 'off' && !trackFor() ? state.trackId : null), sync: () => syncAudio(), looked: new Map() },
+  ambience: { id: () => (ambientTrackFor() ? null : state?.ambience?.trackId), sync: () => syncAmbience(), looked: new Map() }
+};
+let lookups = Promise.resolve(); // one at a time, so an older answer never replaces a newer one
+
+function lookForTrack(layer) {
+  const id = layer.id();
+  if (!id || layer.looked.has(id)) return;
+  layer.looked.set(id, 'looking');
+  lookups = lookups.then(async () => {
+    if (layer.id() === id) {
+      await loadLibrary(true);
+      layer.looked.set(id, 'done');
+    } else layer.looked.delete(id); // found by the other layer's look, or the GM has moved on
+    if (!layer.id()) layer.sync();
+    updateDisplay();
+    showLost();
+  });
+}
+const isLost = () => tuned && Object.values(layers).some((layer) => layer.looked.get(layer.id()) === 'done');
+/** Say so when a track cannot be found, and take it back once that is over. */
+function showLost() {
+  if (isLost()) hint(LOST, true);
+  else if (tuned && $('audioHint').textContent === LOST) hint(TUNED);
 }
 
 function renderLibrary() {
@@ -246,6 +281,7 @@ function updateWave(active) {
 }
 
 function syncAudio() {
+  lookForTrack(layers.radio);
   const track = trackFor();
   if (!tuned || !track || state?.mode === 'off') { audio.pause(); return; }
   let src;
@@ -269,7 +305,7 @@ function syncAudio() {
       audio.play().then(() => {
         // A pending play() may finish after LEAVE FREQUENCY was clicked.
         if (!tuned) { audio.pause(); return; }
-        hint('You are tuned in. GM controls the broadcast.');
+        if (!isLost()) hint(TUNED);
       }).catch(() => {
         if (tuned) hint('Your browser blocked playback. Tap LEAVE FREQUENCY, then TUNE IN again.', true);
       });
@@ -280,6 +316,7 @@ function syncAudio() {
 // A second HTMLAudioElement plays ambience concurrently with the radio.
 // It uses its own independent clock so changing radio transport cannot reset it.
 function syncAmbience() {
+  lookForTrack(layers.ambience);
   const ambient = state?.ambience;
   const track = ambientTrackFor();
   if (!tuned || !track) { ambientAudio.pause(); return; }
@@ -318,6 +355,7 @@ function onState(next) {
   if (!previous || previous.ambience.revision !== state.ambience.revision || previous.ambience.trackId !== state.ambience.trackId || previous.ambience.playing !== state.ambience.playing) syncAmbience();
   if (!previous || previous.station !== state.station) renderLibrary();
   updateDisplay();
+  showLost();
 }
 function setTuned(value) {
   tuned = value;
@@ -326,6 +364,7 @@ function setTuned(value) {
     syncAudio();
     syncAmbience();
     if (!trackFor() && !ambientTrackFor()) hint('Tuned in. Waiting for the GM to start playback.');
+    showLost();
   } else { audio.pause(); ambientAudio.pause(); hint('Audio muted on this device. The shared radio and ambience keep going.'); }
   updateDisplay();
 }
